@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
 
     SO["🛒 Sales Order<br><br>Qty: 10<br>Status: Open<br>Open Qty: 10"]
@@ -20,3 +21,4 @@ flowchart LR
     D2 --> S2
     S2 --> D3
     D3 --> S3
+```

@@ -1,4 +1,3 @@
-# Diagrama-en-Mermaid-de-entegas-parciales
 flowchart LR
 
     SO["Sales Order<br><br>Qty: 10<br>Status: Open<br>Open Qty: 10"]
